@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Rudar Monga 👋
 
-<!--
-**rudarmonga/rudarmonga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Product Engineering Student  
+💻 Passionate about DSA, React, and Backend Development  
+🔐 Exploring Cybersecurity & AI/ML  
+🚀 Building projects to improve every single day  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- 💻 C++ | Java | JavaScript  
+- 🌐 React.js | Node.js | Express  
+- 🗄 MongoDB  
+- 🔐 Cybersecurity Basics  
+
+---
+
+## 📊 Current Focus
+- Mastering Data Structures & Algorithms  
+- Building full-stack projects  
+- Improving problem-solving consistency  
+
+---
+
+🔥 Consistency > Motivation

@@ -1,25 +1,44 @@
 # Hi, I'm Rudar Monga 👋
 
-🎓 Software Product Engineering Student  
-💻 Passionate about DSA, React, and Backend Development  
-🔐 Exploring Cybersecurity & AI/ML  
-🚀 Building projects to improve every single day  
+🎓 **Software Engineering Student** at Chitkara University (Kalvium)
+💻 Passionate about backend engineering, full-stack development, and data structures & algorithms
+🚀 Building scalable software systems with modern web technologies while continuously strengthening my computer science fundamentals.
 
 ---
 
 ## 🛠 Tech Stack
-- 💻 C++ | Java | JavaScript  
-- 🌐 React.js | Node.js | Express  
-- 🗄 MongoDB  
-- 🔐 Cybersecurity Basics  
+
+**Programming Languages:** C++, Java, Python, JavaScript, TypeScript
+
+**Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS
+
+**Backend:** Node.js, Express.js, REST APIs
+
+**Databases:** PostgreSQL, MongoDB, MySQL, Prisma ORM
+
+**Developer Tools:** Git, GitHub, Docker, Linux/Unix, Postman
 
 ---
 
-## 📊 Current Focus
-- Mastering Data Structures & Algorithms  
-- Building full-stack projects  
-- Improving problem-solving consistency  
+## 📌 Currently Working On
+
+* Building scalable full-stack applications
+* Strengthening Data Structures & Algorithms
+* Exploring backend architecture and database design
+* Learning system design and distributed systems
 
 ---
 
-🔥 Consistency > Motivation
+## 📈 Highlights
+
+* 🏆 Top 14 National – Kalvium Campusleet Challenge
+* 🥈 4th Place – Code Wars, IEEE Chitkara University
+* 💡 Built multiple production-ready full-stack applications
+* 💻 Solved **196+** algorithmic problems on LeetCode
+
+---
+
+### 💬 Motto
+
+> *Build consistently. Learn continuously. Improve every day.*
+
